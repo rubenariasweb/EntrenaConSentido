@@ -10,3 +10,28 @@ body { @apply bg-slate-50 text-slate-900; }
 .btn { @apply inline-flex items-center justify-center px-4 py-2 rounded-lg font-semibold transition; }
 .btn-primary { @apply bg-accent text-white hover:bg-accent2; }
 .card { @apply bg-white rounded-xl shadow p-4; }
+
+/* Permitir que el texto se rompa en móviles */
+h1, h2, h3, p, .btn {
+  overflow-wrap: break-word;
+  word-break: break-word;
+  white-space: normal;
+}
+
+/* Ajustar tipografía y paddings en pantallas pequeñas */
+@media (max-width: 640px) {
+  .container {
+    padding: 1rem; /* menos padding lateral */
+  }
+
+  h1 {
+    font-size: 1.5rem; /* se adapta mejor a móvil */
+    line-height: 1.2;
+  }
+
+  .btn {
+    padding: 0.75rem 1rem;
+    font-size: 0.9rem;
+  }
+}
+
